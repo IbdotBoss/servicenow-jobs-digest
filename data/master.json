@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05",
-  "total": 1705,
-  "total_active": 182,
-  "licenced_sponsors": 594,
+  "updated": "2026-12-06",
+  "total": 1708,
+  "total_active": 169,
+  "licenced_sponsors": 595,
   "daily_snapshots": [
     "2026-05-06",
     "2026-05-07",
@@ -189,12 +189,13 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "sources": {
-    "JobServe": 961,
+    "JobServe": 963,
     "Hunt UK": 429,
-    "LinkedIn": 291,
+    "LinkedIn": 293,
     "ServiceNow Careers": 51,
     "Nelson Frank": 11,
     "ComputerJobs": 9,
@@ -208,6 +209,95 @@
     "CV-Library": 1
   },
   "jobs": [
+    {
+      "title": "ServiceNow Developer SecOps and VR Outside IR35",
+      "company": "Opus Recruitment Solutions",
+      "location": "GBP",
+      "salary_display": "Not listed",
+      "date_posted": "2026-12-05 11:07:14",
+      "url": "https://www.jobserve.com/gb/en/mob/job/63C40D5C30A70AAC79/",
+      "source": "JobServe",
+      "source_type": "aggregator",
+      "sn_role": true,
+      "role_type": "developer",
+      "remote": "onsite",
+      "employment": "permanent",
+      "sc_clearance": false,
+      "grad_scheme": false,
+      "link_status": "live",
+      "visa_sponsorship": "unknown",
+      "description": "Posted 17 hours ago",
+      "scraped_at": "2026-12-06 05:00:42",
+      "sponsor_licence": false,
+      "sponsorship_mentioned": false,
+      "recruiter": true,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "sources": [
+        "JobServe"
+      ],
+      "date_reliable": true,
+      "status": "active"
+    },
+    {
+      "title": "Senior ServiceNow Developer",
+      "company": "HACKAJOB LTD",
+      "location": "Glasgow",
+      "salary_display": "Not listed",
+      "date_posted": "2026-12-05 13:07:50",
+      "url": "https://www.jobserve.com/gb/en/mob/job/F584DC3B0A1D17A7F2/",
+      "source": "JobServe",
+      "source_type": "aggregator",
+      "sn_role": true,
+      "role_type": "developer",
+      "remote": "onsite",
+      "employment": "permanent",
+      "sc_clearance": false,
+      "grad_scheme": false,
+      "link_status": "live",
+      "visa_sponsorship": "unknown",
+      "description": "Posted 15 hours ago",
+      "scraped_at": "2026-12-06 05:00:42",
+      "sponsor_licence": false,
+      "sponsorship_mentioned": false,
+      "recruiter": true,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "sources": [
+        "JobServe"
+      ],
+      "date_reliable": true,
+      "status": "active"
+    },
+    {
+      "title": "ITSM Architect",
+      "company": "Archer",
+      "location": "London, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4497389805/",
+      "date_posted": "2026-12-04",
+      "source": "LinkedIn",
+      "role_type": "architect",
+      "sn_role": true,
+      "remote": "onsite",
+      "employment": "permanent",
+      "sc_clearance": false,
+      "grad_scheme": false,
+      "link_status": "live",
+      "visa_sponsorship": "unknown",
+      "sponsor_licence": true,
+      "sponsorship_mentioned": false,
+      "description": "",
+      "scraped_at": "2026-12-06",
+      "recruiter": false,
+      "sponsorship_scan": "linkedin_js (cannot read full description)",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "sources": [
+        "LinkedIn"
+      ],
+      "date_reliable": true,
+      "status": "active"
+    },
     {
       "title": "ServiceNow Developer | SecOps and VR | Outside IR35",
       "company": "Opus Recruitment Solutions Ltd",
@@ -231,7 +321,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
@@ -261,7 +351,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
@@ -291,7 +381,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
@@ -321,7 +411,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
@@ -2024,7 +2114,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
@@ -2412,7 +2502,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
@@ -2525,7 +2615,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -2539,7 +2629,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Senior ServiceNow Developer",
@@ -2554,7 +2644,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": true,
       "sponsorship_mentioned": false,
@@ -2568,7 +2658,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Lead ServiceNow Solution Architect",
@@ -2583,7 +2673,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -2597,7 +2687,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow SecOps Developer",
@@ -2670,7 +2760,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -2684,7 +2774,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Sec Ops",
@@ -2699,7 +2789,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -2713,7 +2803,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Lead Developer",
@@ -2728,7 +2818,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": true,
       "sponsorship_mentioned": false,
@@ -2742,7 +2832,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Consultant - Developer and ServiceNow Engineer and SecOps and SIR and VR AND Threat Intelligence and Security Operations (Remote Role)",
@@ -2757,7 +2847,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -2771,7 +2861,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Sr Manager, Solution Consulting - Employee Experience",
@@ -2796,7 +2886,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -2826,7 +2916,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -2856,7 +2946,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -2878,7 +2968,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "description": "Posted 18 hours ago",
       "scraped_at": "2026-11-20 05:01:04",
@@ -2891,7 +2981,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Tech BA - ServiceNow/CSDM",
@@ -2939,7 +3029,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "sc_blocked",
       "description": "Posted 13 hours ago",
       "scraped_at": "2026-11-20 05:01:04",
@@ -2953,7 +3043,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ITOM Technical Architect - 10996939",
@@ -2970,7 +3060,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "description": "Posted 18 hours ago",
       "scraped_at": "2026-11-20 05:01:04",
@@ -2983,7 +3073,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Transition Process Consultant - ITIL 4 - Active DV Clearance",
@@ -3031,7 +3121,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "sc_blocked",
       "description": "Posted 19 hours ago",
       "scraped_at": "2026-11-20 05:01:04",
@@ -3045,7 +3135,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow ITSM Project Manager - 12 Month FTC - up to \u00a380,000",
@@ -3100,7 +3190,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -4986,7 +5076,7 @@
       "company": "DXC Technology",
       "location": "London, England, United Kingdom",
       "url": "https://www.linkedin.com/jobs/view/4463899352/",
-      "date_posted": "2026-11-12",
+      "date_posted": "2026-12-04",
       "source": "LinkedIn",
       "role_type": "other",
       "sn_role": true,
@@ -4994,7 +5084,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -5003,12 +5093,12 @@
       "recruiter": false,
       "sponsorship_scan": "linkedin_js (cannot read full description)",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-14",
+      "last_seen": "2026-12-06",
       "sources": [
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "active"
     },
     {
       "title": "ServiceNow Security Consultant",
@@ -5122,7 +5212,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -6424,7 +6514,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -6896,7 +6986,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -8410,7 +8500,7 @@
       "recruiter": false,
       "sponsorship_scan": "Job cannot sponsor",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -8442,7 +8532,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -8474,7 +8564,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -8595,7 +8685,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -8628,7 +8718,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -8661,7 +8751,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -8694,7 +8784,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -8726,7 +8816,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -8758,7 +8848,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -9048,7 +9138,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": true,
       "sponsorship_mentioned": false,
@@ -9062,7 +9152,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Developer",
@@ -9495,7 +9585,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -9509,7 +9599,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Technical ServiceNow Architect",
@@ -9524,7 +9614,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -9538,7 +9628,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Senior Manager, ITOM & AIOps Solution Consulting",
@@ -9671,7 +9761,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -9685,7 +9775,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Business Analyst",
@@ -9771,7 +9861,7 @@
       "recruiter": false,
       "sponsorship_scan": "Will not sponsor",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -9804,7 +9894,7 @@
       "recruiter": false,
       "sponsorship_scan": "5yr UK residency required",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -9914,7 +10004,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "sc_blocked",
       "sponsor_licence": true,
       "sponsorship_mentioned": false,
@@ -9928,7 +10018,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Senior ServiceNow Developer - SC Clearance Required",
@@ -10001,7 +10091,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "sc_blocked",
       "sponsor_licence": true,
       "sponsorship_mentioned": false,
@@ -10015,7 +10105,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Architect",
@@ -11015,7 +11105,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -11029,7 +11119,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Architect",
@@ -11351,7 +11441,7 @@
       "recruiter": false,
       "sponsorship_scan": "Will not sponsor",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -11381,7 +11471,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -11502,7 +11592,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -11534,7 +11624,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -11567,7 +11657,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -11597,7 +11687,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe",
         "Hunt UK"
@@ -11814,7 +11904,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -11968,7 +12058,7 @@
       "sponsorship_scan": "Security clearance required",
       "recruiter": false,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -12398,7 +12488,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -12725,7 +12815,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "sc_blocked",
       "description": "Posted 14 hours ago",
       "scraped_at": "2026-10-20 05:00:13",
@@ -12739,7 +12829,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Architect - HR",
@@ -12856,7 +12946,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -12888,7 +12978,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -12920,7 +13010,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -13276,10 +13366,10 @@
     {
       "title": "Principal Workflow Architect - Core Business Solutions (HRSD & AI)",
       "company": "ServiceNow",
-      "location": "Staines, United Kingdom",
+      "location": "Staines-Upon-Thames, England, United Kingdom",
       "salary_display": "Not listed",
-      "date_posted": "2026-10-29 00:00:00",
-      "url": "https://careers.servicenow.com/jobs/jbr0002145/principal-workflow-architect-core-business-solutions-hrsd-ai/",
+      "date_posted": "2026-12-04",
+      "url": "https://www.linkedin.com/jobs/view/4498176559/",
       "source": "ServiceNow Careers",
       "source_type": "employer",
       "sn_role": true,
@@ -13295,9 +13385,10 @@
       "scraped_at": "2026-10-16 05:01:01",
       "sponsorship_mentioned": false,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
-        "ServiceNow Careers"
+        "ServiceNow Careers",
+        "LinkedIn"
       ],
       "recruiter": false,
       "date_reliable": true,
@@ -15168,7 +15259,7 @@
       "scraped_at": "2026-10-08 05:00:35",
       "sponsorship_mentioned": false,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -15272,8 +15363,8 @@
       "company": "NHS Professionals",
       "location": "London",
       "salary_display": "Not listed",
-      "date_posted": "2026-11-27 21:07:30",
-      "url": "https://www.jobserve.com/gb/en/mob/job/0B7E9B6CF8D8F71156/",
+      "date_posted": "2026-12-05 19:37:34",
+      "url": "https://www.jobserve.com/gb/en/mob/job/7DC1F1250E5666340C/",
       "source": "JobServe",
       "source_type": "aggregator",
       "sn_role": false,
@@ -15289,7 +15380,7 @@
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
@@ -15402,7 +15493,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unavailable",
       "description": "Posted 18 hours ago",
       "scraped_at": "2026-10-06 05:00:12",
@@ -15415,7 +15506,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Trade Floor Support Analyst (IT Support)",
@@ -16127,7 +16218,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "description": "HR Platforms ServiceNow HRSD Manager",
@@ -16139,7 +16230,7 @@
         "Hunt UK"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Service Delivery Manager",
@@ -16156,7 +16247,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 39 mins ago",
       "scraped_at": "2026-10-05 05:00:15",
@@ -16169,7 +16260,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Onsite IT Support Analyst",
@@ -16186,7 +16277,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 13 hours ago",
       "scraped_at": "2026-10-05 05:00:15",
@@ -16199,7 +16290,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Manager, Lead Specialist, ServiceNow CMDB Solution Architect",
@@ -16521,7 +16612,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 7 hours ago",
       "scraped_at": "2026-10-03 05:00:10",
@@ -16534,7 +16625,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "ServiceNow Offering Development Manager",
@@ -17501,7 +17592,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -17561,7 +17652,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
@@ -17703,7 +17794,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 4 hours ago",
       "scraped_at": "2026-09-25 05:00:09",
@@ -17716,7 +17807,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "ServiceNow Technical Consultant",
@@ -18074,7 +18165,7 @@
       "sponsorship_scan": "Security clearance required",
       "recruiter": false,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -18830,7 +18921,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-09-19",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -20457,7 +20548,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 7 hours ago",
       "scraped_at": "2026-09-10 05:00:15",
@@ -20470,7 +20561,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Service Desk & Support Manager",
@@ -20991,7 +21082,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "sponsorship_mentioned": false,
       "description": "",
       "date_posted": "2026-09-09",
@@ -21003,7 +21094,7 @@
       "sources": [
         "LinkedIn"
       ],
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Solutions Architect - ServiceNow",
@@ -23443,7 +23534,7 @@
       "scraped_at": "2026-08-22 05:03:00",
       "recruiter": false,
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -24746,10 +24837,10 @@
     {
       "title": "ServiceNow developer",
       "company": "83zero Limited",
-      "location": "85k Annual GBP",
+      "location": "450.00 Daily - 500.00 Daily GBP",
       "salary_display": "Not listed",
-      "date_posted": "2026-09-05 20:50:03",
-      "url": "https://www.jobserve.com/gb/en/mob/job/6A43D6D9AE04C5E1C5/",
+      "date_posted": "2026-12-05 23:13:24",
+      "url": "https://www.jobserve.com/gb/en/mob/job/5350D40D346D8715C2/",
       "source": "JobServe",
       "source_type": "aggregator",
       "sn_role": true,
@@ -24765,12 +24856,12 @@
       "sponsor_licence": false,
       "recruiter": false,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-09-07",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "expired"
+      "status": "active"
     },
     {
       "title": "ServiceNow developer",
@@ -26932,8 +27023,8 @@
       "company": "83zero Limited",
       "location": "100k Annual GBP",
       "salary_display": "Not listed",
-      "date_posted": "2026-08-28 05:21:36",
-      "url": "https://www.jobserve.com/gb/en/mob/job/67F09F7E9F84EDFFE2/",
+      "date_posted": "2026-12-05 23:13:26",
+      "url": "https://www.jobserve.com/gb/en/mob/job/7906DD5492491A1872/",
       "source": "JobServe",
       "source_type": "aggregator",
       "sn_role": true,
@@ -26949,13 +27040,13 @@
       "sponsor_licence": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-08-05",
-      "last_seen": "2026-08-28",
+      "last_seen": "2026-12-06",
       "sources": [
         "JobServe"
       ],
       "recruiter": false,
       "date_reliable": true,
-      "status": "expired"
+      "status": "active"
     },
     {
       "title": "Shopfloor IT Support",
@@ -28604,7 +28695,7 @@
       "sponsorship_mentioned": true,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-07-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Hunt UK"
       ],
@@ -42704,7 +42795,7 @@
       "sponsor_licence": false,
       "agency_unknown": true,
       "recruiter": false,
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "sources": [
         "Nelson Frank"
       ],
@@ -44832,7 +44923,7 @@
         "ServiceNow Careers"
       ],
       "first_seen": "2026-05-15",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "recruiter": false,
       "date_reliable": true,
       "status": "active"
