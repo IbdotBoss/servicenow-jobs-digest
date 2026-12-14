@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "total": 1739,
-  "total_active": 173,
+  "total_active": 168,
   "licenced_sponsors": 606,
   "daily_snapshots": [
     "2026-05-06",
@@ -197,7 +197,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "sources": {
     "JobServe": 982,
@@ -239,7 +240,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -269,7 +270,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -339,10 +340,10 @@
     {
       "title": "IT Helpdesk Teamleader",
       "company": "IT Talent Solutions Ltd",
-      "location": "150-220pd",
+      "location": "GBP",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-11 15:54:20",
-      "url": "https://www.jobserve.com/gb/en/mob/job/695DE4DC26F4F1798C/",
+      "date_posted": "2026-12-12 20:00:26",
+      "url": "https://www.jobserve.com/gb/en/mob/job/553E87724E160EE936/",
       "source": "JobServe",
       "source_type": "aggregator",
       "sn_role": false,
@@ -359,7 +360,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -537,7 +538,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -1042,7 +1043,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -1072,7 +1073,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -1145,8 +1146,8 @@
       "company": "Opus Recruitment Solutions",
       "location": "GBP",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-05 11:07:14",
-      "url": "https://www.jobserve.com/gb/en/mob/job/63C40D5C30A70AAC79/",
+      "date_posted": "2026-12-13 16:11:47",
+      "url": "https://www.jobserve.com/gb/en/mob/job/62688E8455F4E0881C/",
       "source": "JobServe",
       "source_type": "aggregator",
       "sn_role": true,
@@ -1163,7 +1164,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -1972,7 +1973,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -2348,7 +2349,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "sc_blocked",
       "description": "Posted 12 hours ago",
       "scraped_at": "2026-11-28 05:00:41",
@@ -2362,7 +2363,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Problem Manager",
@@ -2379,7 +2380,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "description": "Posted 14 hours ago",
       "scraped_at": "2026-11-28 05:00:41",
@@ -2392,7 +2393,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Release Manager",
@@ -2409,7 +2410,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "sc_blocked",
       "description": "Posted 12 hours ago",
       "scraped_at": "2026-11-28 05:00:41",
@@ -2423,7 +2424,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Senior Zscaler Service Transition Manager/Operational Readiness LeadOUTSIDE IR35",
@@ -2440,7 +2441,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "description": "Posted 20 hours ago",
       "scraped_at": "2026-11-28 05:00:41",
@@ -2453,7 +2454,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow developer",
@@ -3817,7 +3818,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -3847,7 +3848,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -3877,7 +3878,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -4121,7 +4122,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -6143,7 +6144,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -7445,7 +7446,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -7917,7 +7918,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -9431,7 +9432,7 @@
       "recruiter": false,
       "sponsorship_scan": "Job cannot sponsor",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -9463,7 +9464,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -9495,7 +9496,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -9616,7 +9617,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -9649,7 +9650,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -9682,7 +9683,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -9715,7 +9716,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -9747,7 +9748,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -9779,7 +9780,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -10469,7 +10470,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -10794,7 +10795,7 @@
       "recruiter": false,
       "sponsorship_scan": "Will not sponsor",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -10827,7 +10828,7 @@
       "recruiter": false,
       "sponsorship_scan": "5yr UK residency required",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -12364,7 +12365,7 @@
       "sc_clearance": false,
       "grad_scheme": false,
       "link_status": "live",
-      "visa_sponsorship": "unavailable",
+      "visa_sponsorship": "sc_blocked",
       "sponsor_licence": true,
       "sponsor_likelihood_badge": "",
       "posted_relative": "4d ago",
@@ -12374,7 +12375,7 @@
       "recruiter": false,
       "sponsorship_scan": "Will not sponsor",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -12525,7 +12526,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -12557,7 +12558,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -12590,7 +12591,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -12620,7 +12621,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe",
         "Hunt UK"
@@ -12837,7 +12838,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -12991,7 +12992,7 @@
       "sponsorship_scan": "Security clearance required",
       "recruiter": false,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -13421,7 +13422,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -13879,7 +13880,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -13911,7 +13912,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -13943,7 +13944,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -14318,7 +14319,7 @@
       "scraped_at": "2026-10-16 05:01:01",
       "sponsorship_mentioned": false,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers",
         "LinkedIn"
@@ -14831,7 +14832,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 2 hours ago",
       "scraped_at": "2026-10-14 05:00:11",
@@ -14844,7 +14845,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "IT Asset Manager - ITAM physical ITIL Bank",
@@ -14861,7 +14862,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 2 hours ago",
       "scraped_at": "2026-10-14 05:00:11",
@@ -14874,7 +14875,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Service Desk Analyst",
@@ -14891,7 +14892,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 15 hours ago",
       "scraped_at": "2026-10-13 05:00:14",
@@ -14904,7 +14905,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "SC Cleared IT Support Specialist",
@@ -14921,7 +14922,7 @@
       "employment": "permanent",
       "sc_clearance": true,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "sc_blocked",
       "description": "Posted 18 hours ago",
       "scraped_at": "2026-10-13 05:00:14",
@@ -14935,7 +14936,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Major Incident Manager",
@@ -14952,7 +14953,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 18 hours ago",
       "scraped_at": "2026-10-13 05:00:14",
@@ -14965,7 +14966,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "IT Service Desk Analyst (1st line)",
@@ -16192,7 +16193,7 @@
       "scraped_at": "2026-10-08 05:00:35",
       "sponsorship_mentioned": false,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -16296,8 +16297,8 @@
       "company": "NHS Professionals",
       "location": "London",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-05 19:37:34",
-      "url": "https://www.jobserve.com/gb/en/mob/job/7DC1F1250E5666340C/",
+      "date_posted": "2026-12-13 19:07:39",
+      "url": "https://www.jobserve.com/gb/en/mob/job/F93953D382B1C9B03F/",
       "source": "JobServe",
       "source_type": "aggregator",
       "sn_role": false,
@@ -16313,7 +16314,7 @@
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -17270,7 +17271,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 6 hours ago",
       "scraped_at": "2026-10-04 05:00:13",
@@ -17283,7 +17284,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "IT Change Manager/Analyst",
@@ -18525,7 +18526,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -18787,7 +18788,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 14 hours ago",
       "scraped_at": "2026-09-25 05:00:09",
@@ -18800,7 +18801,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "ServiceNow Technical Consultant",
@@ -19098,7 +19099,7 @@
       "sponsorship_scan": "Security clearance required",
       "recruiter": false,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -19854,7 +19855,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-09-19",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -20847,7 +20848,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "description": "Posted 6 hours ago",
       "scraped_at": "2026-09-13 05:00:20",
@@ -20860,7 +20861,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Developer",
@@ -24451,7 +24452,7 @@
       "location": "London, United Kingdom",
       "salary_display": "Not listed",
       "date_posted": "2026-11-16 17:48:54",
-      "url": "https://careers.servicenow.com/jobs/jbr0001476/forward-deployed-solution-engineer-applied-ai-fde/",
+      "url": "https://careers.servicenow.com/jobs/jbr0002184/forward-deployed-solution-engineer-applied-ai-fde/",
       "source": "ServiceNow Careers",
       "source_type": "employer",
       "sn_role": true,
@@ -24467,7 +24468,7 @@
       "scraped_at": "2026-08-22 05:03:00",
       "recruiter": false,
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -27956,8 +27957,8 @@
       "company": "83zero Limited",
       "location": "100k Annual GBP",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-11 05:34:47",
-      "url": "https://www.jobserve.com/gb/en/mob/job/769C0A0071F30709BF/",
+      "date_posted": "2026-12-13 20:13:46",
+      "url": "https://www.jobserve.com/gb/en/mob/job/23B6224134E41487B2/",
       "source": "JobServe",
       "source_type": "aggregator",
       "sn_role": true,
@@ -27973,7 +27974,7 @@
       "sponsor_licence": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-08-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -29628,7 +29629,7 @@
       "sponsorship_mentioned": true,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-07-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Hunt UK"
       ],
@@ -36744,7 +36745,7 @@
       "sponsor_licence": false,
       "recruiter": false,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -38636,7 +38637,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "sponsor_licence": true,
       "description": "Company Description It all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today \u2014 ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, includ",
@@ -38648,7 +38649,7 @@
         "ServiceNow Careers"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "ServiceNow Technical Consultant - SC Clearance Required",
@@ -41150,7 +41151,7 @@
       "sponsor_licence": true,
       "recruiter": false,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "JobServe"
       ],
@@ -43728,7 +43729,7 @@
       "sponsor_licence": false,
       "agency_unknown": true,
       "recruiter": false,
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "Nelson Frank"
       ],
@@ -45856,7 +45857,7 @@
         "ServiceNow Careers"
       ],
       "first_seen": "2026-05-15",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "recruiter": false,
       "date_reliable": true,
       "status": "active"
