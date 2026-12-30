@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29",
-  "total": 1847,
-  "total_active": 196,
+  "updated": "2026-12-30",
+  "total": 1848,
+  "total_active": 192,
   "licenced_sponsors": 655,
   "daily_snapshots": [
     "2026-05-06",
@@ -213,10 +213,11 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "sources": {
-    "JobServe": 1024,
+    "JobServe": 1025,
     "Hunt UK": 460,
     "LinkedIn": 332,
     "ServiceNow Careers": 61,
@@ -233,11 +234,41 @@
   },
   "jobs": [
     {
+      "title": "Major Incident Management Lead",
+      "company": "Pontoon",
+      "location": "Chester",
+      "salary_display": "Not listed",
+      "date_posted": "2026-12-29 13:07:00",
+      "url": "https://www.jobserve.com/gb/en/mob/job/15E57BABBE08D3BA49/",
+      "source": "JobServe",
+      "source_type": "aggregator",
+      "sn_role": false,
+      "role_type": "sn-adjacent",
+      "remote": "onsite",
+      "employment": "permanent",
+      "sc_clearance": false,
+      "grad_scheme": false,
+      "link_status": "live",
+      "visa_sponsorship": "unknown",
+      "description": "Posted 15 hours ago",
+      "scraped_at": "2026-12-30 05:00:14",
+      "sponsor_licence": false,
+      "sponsorship_mentioned": false,
+      "recruiter": false,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "sources": [
+        "JobServe"
+      ],
+      "date_reliable": true,
+      "status": "active"
+    },
+    {
       "title": "ServiceNow Solution Consultant",
       "company": "SOFTSERVE SYSTEMS LTD",
       "location": "United Kingdom",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-solution-consultant-at-softserve-3utowqix9jmd",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -258,7 +289,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -299,7 +330,7 @@
       "company": "ASHURST PERKINS COIE UK LLP",
       "location": "Glasgow, Scotland",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/bsc-servicenow-senior-specialist-6-month-ftc-at-ashurst-perkins-coie-bw09miuuloaa",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -319,7 +350,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -331,7 +362,7 @@
       "company": "OPAL WAVE SOLUTIONS LIMITED",
       "location": "London Area",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-account-executive-at-ntt-data-business-solutions-7iep6kmnlk1s",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -351,7 +382,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -453,7 +484,7 @@
       "company": "LSA RECRUIT LIMITED",
       "location": "Reading, England",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/portfolio-program-manager-percente2percent80percent93-servicenow-telco-program-at-lsa-recruit-p7rmsdqohtql",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -474,7 +505,7 @@
       "recruiter": true,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -965,8 +996,8 @@
       "company": "Department for Work and Pensions",
       "location": "GBP",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-22 02:24:28",
-      "url": "https://www.jobserve.com/gb/en/mob/job/9A9BF18291C5085FC5/",
+      "date_posted": "2026-12-29 19:10:26",
+      "url": "https://www.jobserve.com/gb/en/mob/job/2C76B9D727B9994581/",
       "source": "JobServe",
       "source_type": "aggregator",
       "sn_role": false,
@@ -983,7 +1014,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-30",
       "sources": [
         "JobServe"
       ],
@@ -1024,7 +1055,7 @@
       "company": "Hitachi Digital Services UK Limited",
       "location": "London, England",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-technical-lead-70858-at-hitachi-digital-services-1hdfxqu9rdro",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -1045,7 +1076,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -1075,7 +1106,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -1087,7 +1118,7 @@
       "company": "KPMG LLP",
       "location": "United Kingdom",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/director-servicenow-delivery-lead-at-kpmg-uk-ltn0kc-bfxyq",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -1107,7 +1138,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -1119,7 +1150,7 @@
       "company": "FOCUS CLOUD GROUP LIMITED",
       "location": "England",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-platform-architect-at-focus-on-sap-klp0elntvokv",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -1139,7 +1170,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -1151,7 +1182,7 @@
       "company": "CSC Computer Sciences Limited",
       "location": "Erskine, Scotland",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/senior-servicenow-technical-consultant-onsite-erskine-at-dxc-technology-0tzpgnigk8ps",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -1172,7 +1203,7 @@
       "recruiter": false,
       "sponsorship_scan": "Will not sponsor",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -1184,7 +1215,7 @@
       "company": "London Borough of Barnet",
       "location": "London, England",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/itsm-servicenow-administrator-12-months-ftc-at-barnet-council-prcf6pweonjo",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -1204,7 +1235,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -1249,7 +1280,7 @@
       "company": "KPMG LLP",
       "location": "United Kingdom",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-delivery-lead-at-kpmg-uk-czv26psgrosj",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -1269,7 +1300,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -1310,7 +1341,7 @@
       "company": "IXCEED SOLUTIONS LTD",
       "location": "London Area",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-project-manager-20192-at-ixceed-solutions-wh80q9tsk-zz",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -1330,7 +1361,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -1694,7 +1725,7 @@
       "company": "AUTOMATION LOGIC LTD",
       "location": "London, England",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-architect-at-version-1-p6vzwmdmclok",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -1715,7 +1746,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -2081,7 +2112,7 @@
       "company": "KPMG LLP",
       "location": "United Kingdom",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-senior-solution-architect-at-kpmg-uk-fevohpmvnxzl",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -2101,7 +2132,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -2131,7 +2162,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -2295,7 +2326,7 @@
       "company": "Advanced 365 Limited",
       "location": "Birmingham, UK",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-developer-u5dv2i0e339f",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -2316,7 +2347,7 @@
       "recruiter": false,
       "sponsorship_scan": "Will not sponsor",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -2328,7 +2359,7 @@
       "company": "HARVEY NASH LIMITED",
       "location": "Manchester Area",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/solutions-architect-servicenow-at-harvey-nash-i-x5ocy2yslk",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -2348,7 +2379,7 @@
       "sponsorship_mentioned": false,
       "recruiter": true,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -2360,7 +2391,7 @@
       "company": "Cognizant Worldwide Limited",
       "location": "London, England",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/senior-servicenow-developer-at-cognizant-ourmvpm2rkmk",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -2381,7 +2412,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -2425,7 +2456,7 @@
       "company": "NEEV LIMITED",
       "location": "London Area",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-architect-at-neev-tx3guidukl2s",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -2446,7 +2477,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -2523,7 +2554,7 @@
       "company": "TELEF\u00d3NICA TECH UK DATA & AI LIMITED",
       "location": "United Kingdom",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-administrator-at-telefpercentc3percentb3nica-tech-en-uvea-dkfzth",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -2543,7 +2574,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -2555,7 +2586,7 @@
       "company": "Telefonica Tech UK Limited",
       "location": "United Kingdom",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-administrator-rfl6gdsmesx2",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -2575,7 +2606,7 @@
       "sponsorship_mentioned": true,
       "recruiter": false,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -2834,7 +2865,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -2864,7 +2895,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -3458,7 +3489,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -3472,7 +3503,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ITSM Platform Manager",
@@ -3487,7 +3518,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -3501,7 +3532,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "Partner Technology Architect",
@@ -3526,7 +3557,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -3866,7 +3897,7 @@
       "company": "Office for National Statistics",
       "location": "Titchfield, England",
       "url": "https://huntukvisasponsors.com/job/lead-infrastructure-engineer-servicenow-at-office-for-national-statistics-2luwfjuqrfxk",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "source": "LinkedIn",
       "role_type": "developer",
       "sn_role": true,
@@ -3883,7 +3914,7 @@
       "recruiter": false,
       "sponsorship_scan": "linkedin_js (cannot read full description)",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "LinkedIn",
         "Hunt UK"
@@ -4361,7 +4392,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -4391,7 +4422,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -6620,7 +6651,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -6634,7 +6665,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ITSM & Integration Architect - DV Cleared",
@@ -7196,7 +7227,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -7440,7 +7471,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -11110,7 +11141,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": true,
       "sponsorship_mentioned": false,
@@ -11124,7 +11155,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ServiceNow Technical Consultant",
@@ -11236,7 +11267,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -12864,7 +12895,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "sponsor_licence": true,
       "sponsorship_mentioned": false,
@@ -12878,7 +12909,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "ITSM Solution Consultant",
@@ -13013,7 +13044,7 @@
       "company": "IBM UNITED KINGDOM LIMITED",
       "location": "Manchester, England",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-developer-sc-clearance-required-at-ibm-3iqlzvpm2zks",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -13034,7 +13065,7 @@
       "recruiter": false,
       "sponsorship_scan": "Security clearance required",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -14168,7 +14199,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 12 hours ago",
       "scraped_at": "2026-10-29 05:01:04",
@@ -14181,7 +14212,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Portfolio/Program Manager/Delivery Director - ServiceNow (Telco Transformation Program)",
@@ -14198,7 +14229,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 16 hours ago",
       "scraped_at": "2026-10-29 05:01:04",
@@ -14211,7 +14242,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "ServiceNow Project Manager - 12 Month FTC - \u00a370k",
@@ -14459,7 +14490,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "sponsor_licence": true,
       "sponsorship_mentioned": false,
@@ -14473,7 +14504,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "ServiceNow ITOM Specialist",
@@ -14488,7 +14519,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -14502,7 +14533,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "ServiceNow Lead Developer",
@@ -15154,7 +15185,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "sponsor_licence": false,
       "sponsorship_mentioned": false,
@@ -15168,7 +15199,7 @@
         "LinkedIn"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "ServiceNow Architect",
@@ -16452,7 +16483,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 20 hours ago",
       "scraped_at": "2026-10-22 05:00:10",
@@ -16465,7 +16496,7 @@
         "JobServe"
       ],
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "ServiceNow Test Manager- Transformation",
@@ -17637,7 +17668,7 @@
       "scraped_at": "2026-10-16 05:01:01",
       "sponsorship_mentioned": false,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers",
         "LinkedIn"
@@ -19511,7 +19542,7 @@
       "scraped_at": "2026-10-08 05:00:35",
       "sponsorship_mentioned": false,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -19625,7 +19656,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "live",
+      "link_status": "stale",
       "visa_sponsorship": "unknown",
       "description": "Posted 20 hours ago",
       "scraped_at": "2026-10-07 05:00:11",
@@ -19638,7 +19669,7 @@
       ],
       "recruiter": false,
       "date_reliable": true,
-      "status": "active"
+      "status": "stale"
     },
     {
       "title": "2nd Line IT Support Analyst - Contract - Inside IR35",
@@ -19684,7 +19715,7 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "unknown",
       "description": "Posted 12 hours ago",
       "scraped_at": "2026-10-06 05:00:12",
@@ -19697,7 +19728,7 @@
       ],
       "recruiter": false,
       "date_reliable": true,
-      "status": "stale"
+      "status": "expired"
     },
     {
       "title": "Head of Digital Platform Enablement - ServiceNow/Observability/DevOps/Platform Engineering",
@@ -23173,7 +23204,7 @@
       "sponsorship_mentioned": false,
       "recruiter": false,
       "first_seen": "2026-09-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -27770,7 +27801,7 @@
       "location": "London, United Kingdom",
       "salary_display": "Not listed",
       "date_posted": "2026-11-16 17:48:54",
-      "url": "https://careers.servicenow.com/jobs/jbr0002184/forward-deployed-solution-engineer-applied-ai-fde/",
+      "url": "https://careers.servicenow.com/jobs/jbr0001476/forward-deployed-solution-engineer-applied-ai-fde/",
       "source": "ServiceNow Careers",
       "source_type": "employer",
       "sn_role": true,
@@ -27786,7 +27817,7 @@
       "scraped_at": "2026-08-22 05:03:00",
       "recruiter": false,
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "ServiceNow Careers"
       ],
@@ -29529,7 +29560,7 @@
       "company": "HCL Technologies UK Limited",
       "location": "United Kingdom",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/senioradministrator-servicenowjavascript-nrdhnjuaxkmt",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -29546,7 +29577,7 @@
       "scraped_at": "2026-08-15 05:04:08",
       "recruiter": false,
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -34095,7 +34126,7 @@
       "company": "Cognizant Worldwide Limited",
       "location": "London, England",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-developer-at-cognizant-iv8nmmq99vp",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -34113,7 +34144,7 @@
       "sponsorship_scan": "Security clearance required",
       "sponsorship_mentioned": true,
       "first_seen": "2026-07-20",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -36800,7 +36831,7 @@
       "company": "GAZELLE GLOBAL CONSULTING LIMITED",
       "location": "Wokingham, England",
       "salary_display": "Not listed",
-      "date_posted": "2026-12-29",
+      "date_posted": "2026-12-30",
       "url": "https://huntukvisasponsors.com/job/servicenow-platform-architect-at-gazelle-global-7y-9amejzs0p",
       "source": "Hunt UK",
       "source_type": "aggregator",
@@ -36819,7 +36850,7 @@
       "sponsorship_mentioned": true,
       "recruiter": true,
       "first_seen": "2026-07-04",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Hunt UK"
       ],
@@ -45176,8 +45207,8 @@
       "company": "VIQU Ltd",
       "location": "Loughborough, Leicestershire, England",
       "salary_display": "\u00a3250 - 300 per day",
-      "date_posted": "2026-11-30 09:27:34",
-      "url": "https://www.jobserve.com/gb/en/mob/job/841254B29BBCA28AF8/",
+      "date_posted": "2026-12-29 06:28:58",
+      "url": "https://www.jobserve.com/gb/en/mob/job/C3FE1ED5ACE13A4528/",
       "source": "JobServe",
       "source_type": "aggregator",
       "sn_role": false,
@@ -45186,19 +45217,19 @@
       "employment": "permanent",
       "sc_clearance": false,
       "grad_scheme": false,
-      "link_status": "stale",
+      "link_status": "live",
       "visa_sponsorship": "sc_blocked",
       "description": "Posted 12 hours ago",
       "scraped_at": "2026-05-28 05:06:58",
       "sponsor_licence": true,
       "first_seen": "2026-05-28",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-30",
       "sources": [
         "JobServe"
       ],
       "recruiter": false,
       "date_reliable": true,
-      "status": "stale"
+      "status": "active"
     },
     {
       "title": "DV Cleared Service Delivery Manager (Process Owner)",
@@ -47047,7 +47078,7 @@
       "sponsor_licence": false,
       "agency_unknown": true,
       "recruiter": false,
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "sources": [
         "Nelson Frank"
       ],
@@ -49175,7 +49206,7 @@
         "ServiceNow Careers"
       ],
       "first_seen": "2026-05-15",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "recruiter": false,
       "date_reliable": true,
       "status": "active"
